@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Premium Calculator</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="background">
+        <div class="shape shape-1"></div>
+        <div class="shape shape-2"></div>
+        <div class="shape shape-3"></div>
+    </div>
+
+    <div class="calculator-container" id="calculator">
+        <div class="calculator-header">
+            <button class="icon-btn" id="theme-toggle" aria-label="Toggle theme">
+                <i class="fas fa-sun"></i>
+            </button>
+            <button class="icon-btn" id="history-toggle" aria-label="Toggle history">
+                <i class="fas fa-history"></i>
+            </button>
+        </div>
+        
+        <div class="calculator-display">
+            <div class="history-expression" id="previous-operand"></div>
+            <div class="current-value" id="current-operand">0</div>
+        </div>
+
+        <div class="calculator-keypad">
+            <button class="btn btn-utility" data-action="clear-all">AC</button>
+            <button class="btn btn-utility" data-action="clear-entry">CE</button>
+            <button class="btn btn-utility" data-action="percentage">%</button>
+            <button class="btn btn-operator" data-action="divide">÷</button>
+
+            <button class="btn btn-number" data-number="7">7</button>
+            <button class="btn btn-number" data-number="8">8</button>
+            <button class="btn btn-number" data-number="9">9</button>
+            <button class="btn btn-operator" data-action="multiply">×</button>
+
+            <button class="btn btn-number" data-number="4">4</button>
+            <button class="btn btn-number" data-number="5">5</button>
+            <button class="btn btn-number" data-number="6">6</button>
+            <button class="btn btn-operator" data-action="subtract">-</button>
+
+            <button class="btn btn-number" data-number="1">1</button>
+            <button class="btn btn-number" data-number="2">2</button>
+            <button class="btn btn-number" data-number="3">3</button>
+            <button class="btn btn-operator" data-action="add">+</button>
+
+            <button class="btn btn-utility" data-action="toggle-sign">+/-</button>
+            <button class="btn btn-number" data-number="0">0</button>
+            <button class="btn btn-number" data-number=".">.</button>
+            <button class="btn btn-operator btn-equals" data-action="calculate">=</button>
+        </div>
+    </div>
+
+    <!-- History Panel -->
+    <div class="history-panel" id="history-panel">
+        <div class="history-header">
+            <h3>History</h3>
+            <button class="icon-btn" id="close-history" aria-label="Close history">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        <div class="history-content" id="history-list">
+            <!-- History items will be injected here -->
+            <div class="empty-history">No history yet</div>
+        </div>
+        <div class="history-footer">
+            <button class="btn-clear-history" id="clear-history">
+                <i class="fas fa-trash"></i> Clear History
+            </button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
